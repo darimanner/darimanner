@@ -1,6 +1,6 @@
 # Hi, I'm Kostiantyn
 
-Python backend developer. I build APIs, background workers and data pipelines, and scrape the web when the data has no API.
+Python backend developer. I build APIs, background workers and data pipelines, and scrape the web
 
 ## Stack
 
